@@ -1,0 +1,23 @@
+
+# Ambiente virtual Python
+.venv/
+venv/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Configurações locais do VS Code
+.vscode/
+
+# Arquivos temporários
+*.log
+.DS_Store
+Thumbs.db
+
+# Dados originais e arquivos grandes
+data/vehicles.csv
+data/vehicles_limpos.csv
+
+# Arquivos de sistema
+.env

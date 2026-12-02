@@ -1,0 +1,14 @@
+{
+    "MAE":{
+        "Regressao Linear":9353.4212165595,
+        "Random Forest":4664.8301839775
+    },
+    "RMSE":{
+        "Regressao Linear":17672.6270986728,
+        "Random Forest":11385.2393471182
+    },
+    "R2":{
+        "Regressao Linear":0.2024212637,
+        "Random Forest":0.668978906
+    }
+}
